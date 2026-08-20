@@ -1,6 +1,11 @@
 # Python-based OpenHIM mediators(Docker) for OpenIMIS
 
 
+
+> **HealthFlow Payer System — Egypt context**
+>
+> This repository is maintained under [HealthFlow Payer System](https://github.com/HealthFlow-Payer-System), an Egypt-focused health-insurance platform built on openIMIS foundations. Egypt-specific localization is applied at the assembly and module boundaries; consult the repository-specific configuration and deployment documentation for the capabilities enabled here.
+
 The code contains Python-based OpenHIM mediators created for Healthix by **Dr. Stephen Mburu** and **Mr. Peter Kaniu.** The developers are based in School of Computing and Informatics, University of Nairobi. The mediators expose FHIR R4 APIs for exchange of data between openIMIS and external systems via openHIM.
 
 ---
